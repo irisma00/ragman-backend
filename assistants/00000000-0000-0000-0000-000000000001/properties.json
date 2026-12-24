@@ -1,0 +1,8 @@
+{
+    "aid": "00000000-0000-0000-0000-000000000001",
+    "name": "RAGMan Guide",
+    "shortname": "guide",
+    "role": "assistant",
+    "status": "active",
+    "temperature": 0.2
+}
